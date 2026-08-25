@@ -153,8 +153,3 @@ The testbench also reports total accesses, hits, misses, hit rate, writebacks, a
 - No burst memory interface
 - No byte-enable support
 
-## Resume Description
-
-**2-Way Set-Associative Write-Back Cache — Verilog**
-
-Designed and verified a blocking 2-way set-associative L1 cache with write-back/write-allocate policies, valid and dirty bits, LRU replacement, cache-line refill, dirty eviction, and randomized self-checking verification.
